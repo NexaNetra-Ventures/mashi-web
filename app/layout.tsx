@@ -10,7 +10,7 @@ const hahmlet = Hahmlet({ variable: "--font-hahmlet", subsets: ["latin"], weight
 const plex = IBM_Plex_Sans_KR({ variable: "--font-plex-kr", subsets: ["latin"], weight: ["400", "500", "700"] });
 
 export const metadata: Metadata = {
-  title: "Mashi: Trusted Food Discovery in Seoul",
+  title: "Mashi : Food you can trust in Seoul",
   description:
     "Mashi helps travelers find food in Seoul that fits their dietary needs, from halal and vegetarian to no pork and allergies.",
 };
