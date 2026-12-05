@@ -61,3 +61,24 @@ export function Logo({ uid, wordColor = "#5C2D1B" }: { uid: string; wordColor?: 
     </div>
   );
 }
+
+/** Full lockup: pin with the "m" bowl, wordmark, dotted route arc and a location pin as the i-dot. */
+export function LogoLockup({ uid, markWidth = 54, wordWidth = 156 }: { uid: string; markWidth?: number; wordWidth?: number }) {
+  const wordHeight = Math.round((wordWidth * 1160) / 2645);
+  return (
+    <div role="img" aria-label="mashi" style={{ display: "flex", alignItems: "flex-end", gap: 8 }}>
+      <Mark uid={uid} width={markWidth} letter />
+      <div style={{ paddingBottom: Math.round(wordWidth * 0.028) }}>
+        <svg width={wordWidth} height={wordHeight} viewBox="-40 -1100 2645 1160" aria-hidden="true" style={{ display: "block" }}>
+          <path d="M60 -600 C 300 -1060, 1900 -1160, 2290 -830" fill="none" stroke="#E65A28" strokeWidth="52" strokeLinecap="round" strokeDasharray="0 118" />
+          <g transform="translate(2316.0 -841.4) scale(2.6)">
+            <path fillRule="evenodd" fill="#E65A28" d="M50 114 C36 98 10 74 10 46 A40 40 0 0 1 90 46 C90 74 64 98 50 114 Z M50 28 A17 17 0 1 0 50 62 A17 17 0 1 0 50 28 Z" />
+          </g>
+          {GLYPHS.map(([d, x]) => (
+            <path key={x} transform={`matrix(1 0 0 -1 ${x} 0)`} d={d} fill="#5C2D1B" />
+          ))}
+        </svg>
+      </div>
+    </div>
+  );
+}

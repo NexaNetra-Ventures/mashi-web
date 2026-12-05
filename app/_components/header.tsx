@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { css } from "@/lib/css";
-import { Logo } from "./logo";
+import { LogoLockup } from "./logo";
 
 export type NavKey = "home" | "areas" | "blog" | "tourist" | "about";
 
@@ -28,7 +28,7 @@ export function Header({ active, dropdown = false, waitlistHref = "/#waitlist", 
   return (
     <header style={css(`position: relative; max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; ${bg}`)}>
       <Link href="/" aria-label="Mashi home" style={css("display: flex; text-decoration: none")}>
-        <Logo uid={uid} />
+        <LogoLockup uid={uid} />
       </Link>
       <nav aria-label="Main" style={css("display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px")}>
         {NAV.map(([key, label, href]) => (
