@@ -69,7 +69,7 @@ export function ItaewonView() {
     <div className="mashi">
       <div style={css("background: linear-gradient(180deg, #FFF6EC 0%, #FFFFFF 100%)")}>
         <Header active="areas" uid="itw" />
-        <section style={css("max-width: 1240px; margin: 0 auto; padding: 20px 32px 20px")}>
+        <section style={css("max-width: 100%; margin: 0 auto; padding: 20px 32px 20px")}>
           <nav aria-label="Breadcrumb" style={css("font-size: 14px; color: #555555")}>
             <Link href="/areas" style={css("color: #24457A")}>Areas</Link> <span aria-hidden="true">›</span> Itaewon
           </nav>
@@ -95,7 +95,7 @@ export function ItaewonView() {
           </div>
         </section>
 
-        <section aria-label="Places in Itaewon" style={css("max-width: 1240px; margin: 0 auto; padding: 8px 32px 56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch")}>
+        <section aria-label="Places in Itaewon" style={css("max-width: 100%; margin: 0 auto; padding: 8px 32px 56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch")}>
           <aside aria-label="Itaewon places" style={css("flex: 1 1 360px; max-width: 420px; min-width: 0; align-self: flex-start; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 26px; overflow: hidden; box-shadow: 0 14px 34px rgba(36,69,122,0.12)")}>
             <div style={css("background: #D4F0DF; padding: 22px 22px 18px")}>
               <div style={css("display: flex; align-items: center; gap: 12px")}>

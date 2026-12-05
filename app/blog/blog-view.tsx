@@ -35,12 +35,24 @@ export function BlogView() {
     <div className="mashi">
       <div style={css("background: linear-gradient(180deg, #FFF6EC 0%, #FFFFFF 100%)")}>
         <Header active="blog" uid="blog" />
-        <section style={css("max-width: 1240px; margin: 0 auto; padding: 28px 32px 24px")}>
-          <h1 style={css(`margin: 0; ${HAHMLET} font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.5px; color: #24457A`)}>The Mashi blog</h1>
-          <p style={css("margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #454545; max-width: 620px")}>How-to guides, Muslim-friendly tips and local insights for eating well in Seoul.</p>
+        <section style={css("max-width: 100%; margin: 0 auto; padding: 28px 32px 0")}>
+          <div style={css("display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 22px; border-bottom: 2px solid #24457A")}>
+            <div style={css("min-width: 0")}>
+              <h1 style={css(`margin: 0; ${HAHMLET} font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.5px; color: #24457A`)}>The Mashi blog</h1>
+              <p style={css("margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #454545; max-width: 620px")}>How-to guides, Muslim-friendly tips and local insights for eating well in Seoul.</p>
+            </div>
+            <div role="tablist" aria-label="Blog categories" style={css(`display: flex; flex-wrap: wrap; gap: 4px; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 20px; padding: 6px; box-shadow: ${SHADOW}`)}>
+              {[{ id: "all", label: "All" }, ...CATS].map((c) => {
+                const on = c.id === cat;
+                return (
+                  <button key={c.id} type="button" role="tab" onClick={() => setCat(c.id)} aria-selected={on} style={css(`font-family: inherit; font-size: 15px; font-weight: ${on ? 700 : 500}; min-height: 48px; padding: 0 22px; border: 0; border-radius: 14px; cursor: pointer; background: ${on ? "#24457A" : "transparent"}; color: ${on ? "#FFFFFF" : "#24457A"}`)}>{c.label}</button>
+                );
+              })}
+            </div>
+          </div>
         </section>
 
-        <section aria-labelledby="cat-title" style={css("max-width: 1240px; margin: 0 auto; padding: 8px 32px 24px")}>
+        <section aria-labelledby="cat-title" style={css("max-width: 100%; margin: 0 auto; padding: 8px 32px 24px")}>
           <h2 id="cat-title" style={css(`margin: 0; ${HAHMLET} font-size: 26px; color: #24457A`)}>Browse by category</h2>
           <div style={css("margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px")}>
             {CATS.map((c) => {
@@ -61,7 +73,7 @@ export function BlogView() {
         </section>
 
         {(cat === "all" || cat === "muslim") && (
-          <section aria-label="Featured story" style={css("max-width: 1240px; margin: 0 auto; padding: 16px 32px 8px")}>
+          <section aria-label="Featured story" style={css("max-width: 100%; margin: 0 auto; padding: 16px 32px 8px")}>
             <a href="#" style={css(`position: relative; display: flex; flex-wrap: wrap; overflow: hidden; border-radius: 26px; text-decoration: none; color: #222222; border: 1px solid #FFFFFF; box-shadow: ${SHADOW}; background: rgba(255,246,236,0.78)`)}>
               <div style={css("position: relative; flex: 1 1 480px; min-width: 0; padding: 18px")}>
                 <Photo alt={mosque.alt} tint={mosque.tint} style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; display: block" />
@@ -76,17 +88,9 @@ export function BlogView() {
           </section>
         )}
 
-        <section aria-labelledby="posts-title" style={css("max-width: 1240px; margin: 0 auto; padding: 32px 32px 64px")}>
+        <section aria-labelledby="posts-title" style={css("max-width: 100%; margin: 0 auto; padding: 32px 32px 64px")}>
           <div style={css("display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px")}>
             <h2 id="posts-title" style={css(`margin: 0; ${HAHMLET} font-size: 38px; color: #24457A`)}>{cat === "all" ? "Latest guides" : catById(cat).label}</h2>
-            <div role="group" aria-label="Filter by category" style={css("display: flex; flex-wrap: wrap; gap: 8px")}>
-              {[{ id: "all", label: "All" }, ...CATS].map((c) => {
-                const on = c.id === cat;
-                return (
-                  <button key={c.id} type="button" onClick={() => setCat(c.id)} aria-pressed={on} style={css(`font-family: inherit; font-size: 14px; min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; border: 1px solid ${on ? "#24457A" : "#FFFFFF"}; background: ${on ? "#24457A" : "#FFFFFF"}; color: ${on ? "#FFFFFF" : "#24457A"}; box-shadow: 0 6px 16px rgba(36,69,122,0.10)`)}>{c.label}</button>
-                );
-              })}
-            </div>
           </div>
           <div style={css("margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px")}>
             {posts.map((p) => {
@@ -109,7 +113,7 @@ export function BlogView() {
         </section>
 
         <section aria-labelledby="news-title" style={css("background: #FFF6EC")}>
-          <div style={css("max-width: 1240px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between")}>
+          <div style={css("max-width: 100%; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between")}>
             <div style={css("flex: 1 1 380px; min-width: 0")}>
               <h2 id="news-title" style={css(`margin: 0; ${HAHMLET} font-size: 30px; color: #24457A`)}>New guides in your inbox</h2>
               <p style={css("margin: 6px 0 0; font-size: 15px; color: #454545")}>One email when a new guide is out. No spam.</p>

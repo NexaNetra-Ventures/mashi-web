@@ -36,7 +36,7 @@ export function TouristView() {
     <div className="mashi">
       <div style={css("background: linear-gradient(180deg, #FFF6EC 0%, #FFFFFF 100%)")}>
         <Header active="tourist" uid="tour" />
-        <section style={css("max-width: 1240px; margin: 0 auto; padding: 28px 32px 32px")}>
+        <section style={css("max-width: 100%; margin: 0 auto; padding: 28px 32px 32px")}>
           <h1 style={css(`margin: 0; ${HAHMLET} font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.5px; color: #24457A`)}>Tourist information centers</h1>
           <p style={css("margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #454545; max-width: 640px")}>Free, walk-in help across Seoul with maps, transport, tickets and directions. Most centers have staff who speak English, Chinese and Japanese.</p>
           <div style={css("margin-top: 24px; display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch")}>
@@ -57,7 +57,7 @@ export function TouristView() {
           </div>
         </section>
 
-        <section aria-labelledby="list-title" style={css("max-width: 1240px; margin: 0 auto; padding: 16px 32px 56px")}>
+        <section aria-labelledby="list-title" style={css("max-width: 100%; margin: 0 auto; padding: 16px 32px 56px")}>
           <div style={css("display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px")}>
             <div>
               <h2 id="list-title" style={css(`margin: 0; ${HAHMLET} font-size: 38px; color: #24457A`)}>Centers in Seoul</h2>

@@ -40,7 +40,7 @@ export function AboutView() {
     <div className="mashi">
       <div style={css("background: linear-gradient(180deg, #FFF6EC 0%, #FFFFFF 100%)")}>
         <Header active="about" uid="about" />
-        <section style={css("max-width: 1240px; margin: 0 auto; padding: 28px 32px 0")}>
+        <section style={css("max-width: 100%; margin: 0 auto; padding: 28px 32px 0")}>
           <div style={css("display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 22px; border-bottom: 2px solid #24457A")}>
             <div style={css("min-width: 0")}>
               <h1 style={css(`margin: 0; ${HAHMLET} font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.5px; color: #24457A`)}>About Mashi</h1>
@@ -57,7 +57,7 @@ export function AboutView() {
           </div>
         </section>
 
-        <div style={css("max-width: 1240px; margin: 0 auto; padding: 32px 32px 64px")}>
+        <div style={css("max-width: 100%; margin: 0 auto; padding: 32px 32px 64px")}>
           <div style={css("min-width: 0; max-width: 980px")}>
             {tab === "about" && (
               <section id="about-us" aria-labelledby="h-about">

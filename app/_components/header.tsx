@@ -26,7 +26,7 @@ const linkStyle = (active: boolean) =>
 export function Header({ active, dropdown = false, waitlistHref = "/#waitlist", uid = "h1", bg = "" }: { active: NavKey; dropdown?: boolean; waitlistHref?: string; uid?: string; bg?: string }) {
   const [open, setOpen] = useState(false);
   return (
-    <header style={css(`position: relative; max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; ${bg}`)}>
+    <header style={css(`position: relative; max-width: 100%; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; ${bg}`)}>
       <Link href="/" aria-label="Mashi home" style={css("display: flex; text-decoration: none")}>
         <LogoLockup uid={uid} />
       </Link>

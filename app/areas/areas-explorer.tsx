@@ -44,7 +44,7 @@ export function AreasExplorer() {
     <div className="mashi mashi-text">
       <div style={css("background: linear-gradient(180deg, #FFF6EC 0%, #FFFFFF 100%)")}>
         <Header active="areas" dropdown uid="areas" />
-        <section style={css("max-width: 1240px; margin: 0 auto; padding: 28px 32px 28px; display: flex; flex-direction: column; gap: 18px")}>
+        <section style={css("max-width: 100%; margin: 0 auto; padding: 28px 32px 28px; display: flex; flex-direction: column; gap: 18px")}>
           <div style={css("min-width: 0")}>
             <h1 style={css(`margin: 0; ${HAHMLET} font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.5px; color: #24457A`)}>Explore Seoul by area</h1>
             <p style={css("margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #454545; max-width: 560px")}>Pick a neighborhood you already know and see what you can eat near the station, with a clear label for how each place was checked.</p>
@@ -72,7 +72,7 @@ export function AreasExplorer() {
         </section>
       </div>
 
-      <div style={css("max-width: 1240px; margin: 0 auto; padding: 0 32px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px")}>
+      <div style={css("max-width: 100%; margin: 0 auto; padding: 0 32px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px")}>
         <span id="diet-label" style={css("font-size: 14px; color: #555555")}>Show places for</span>
         <div role="group" aria-labelledby="diet-label" style={css("display: flex; flex-wrap: wrap; gap: 6px")}>
           {DIETS.map(([id, name]) => (
@@ -81,7 +81,7 @@ export function AreasExplorer() {
         </div>
       </div>
 
-      <main style={css("max-width: 1240px; margin: 0 auto; padding: 0 32px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start")}>
+      <main style={css("max-width: 100%; margin: 0 auto; padding: 0 32px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start")}>
         <section aria-label="Seoul area map" style={css("flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 28px; padding: 18px; box-shadow: 0 14px 34px rgba(36,69,122,0.12)")}>
           <div style={css("display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: 7.5rem 7.5rem 7.5rem 2.75rem 8rem 8rem; gap: 10px")}>
             {AREAS.map((a) => (
@@ -156,7 +156,7 @@ export function AreasExplorer() {
         </aside>
       </main>
 
-      <section aria-label="Help near this area" style={css("max-width: 1240px; margin: 0 auto; padding: 0 32px 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px")}>
+      <section aria-label="Help near this area" style={css("max-width: 100%; margin: 0 auto; padding: 0 32px 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px")}>
         {help.map((x) => (
           <Link key={x.title} href={x.mark === "i" ? "/tourist-centers" : "/about"} style={css("text-decoration: none; display: flex; gap: 14px; align-items: center; border: 1px solid #EEE4DB; border-radius: 22px; padding: 16px 18px")}>
             <span aria-hidden="true" style={css(`width: 44px; height: 44px; border-radius: 14px; background: ${x.bg}; color: ${x.fg}; display: flex; align-items: center; justify-content: center; flex-shrink: 0; ${HAHMLET} font-size: 18px`)}>{x.mark}</span>

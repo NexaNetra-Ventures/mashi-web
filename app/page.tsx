@@ -35,7 +35,7 @@ export default function Home() {
       <div style={css("position: relative; overflow: hidden; background: linear-gradient(180deg, #FFF6EC 0%, #FFE9DC 100%)")}>
         <Header active="home" dropdown uid="home" />
 
-        <section id="map" style={css("position: relative; max-width: 1240px; margin: 0 auto; padding: 40px 32px 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center")}>
+        <section id="map" style={css("position: relative; max-width: 100%; margin: 0 auto; padding: 40px 32px 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center")}>
           <div style={css("flex: 1 1 460px; min-width: 0")}>
             <span style={css("display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.85); border: 1px solid #FFFFFF; border-radius: 999px; padding: 6px 14px 6px 6px; font-size: 13.5px; color: #24457A; box-shadow: 0 6px 16px rgba(36,69,122,0.10)")}>
               <span aria-hidden="true" style={css("background: #E65A28; color: #FFFFFF; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700")}>New</span>
@@ -66,7 +66,7 @@ export default function Home() {
         </section>
       </div>
 
-      <section id="areas" aria-label="Explore by area" style={css("max-width: 1240px; margin: 0 auto; padding: 40px 32px 24px")}>
+      <section id="areas" aria-label="Explore by area" style={css("max-width: 100%; margin: 0 auto; padding: 40px 32px 24px")}>
         <h2 style={css(H2)}>Explore by area</h2>
         <p style={css("margin: 6px 0 0; font-size: 16px; color: #555555")}>Start from the neighborhoods you already know.</p>
         <div style={css("margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px")}>
@@ -89,7 +89,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="picks" style={css("max-width: 1240px; margin: 0 auto; padding: 48px 32px 56px; position: relative")}>
+      <section id="picks" style={css("max-width: 100%; margin: 0 auto; padding: 48px 32px 56px; position: relative")}>
         <div style={css("display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; position: relative")}>
           <div>
             <h2 style={css(H2)}>Today’s spots</h2>
@@ -129,14 +129,14 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="crave-title" style={css("background: #FFF6EC")}>
-        <div style={css("max-width: 1240px; margin: 0 auto; padding: 56px 32px")}>
+        <div style={css("max-width: 100%; margin: 0 auto; padding: 56px 32px")}>
           <h2 id="crave-title" style={css(H2)}>Craving something?</h2>
           <p style={css("margin: 6px 0 0; font-size: 16px; color: #454545")}>Pick a dish and we’ll show you what to ask before you order.</p>
           <DishPicker />
         </div>
       </section>
 
-      <section id="labels" style={css("max-width: 1240px; margin: 0 auto; padding: 64px 32px")}>
+      <section id="labels" style={css("max-width: 100%; margin: 0 auto; padding: 64px 32px")}>
         <h2 style={css(H2)}>How we verify each place</h2>
         <p style={css("margin: 6px 0 0; font-size: 16px; color: #454545; max-width: 640px; line-height: 1.6")}>Every spot shows where its dietary information comes from, so you can decide what you’re comfortable with before you walk in.</p>
         <div style={css("margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px")}>
@@ -157,7 +157,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="team" style={css("max-width: 1240px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center")}>
+      <section id="team" style={css("max-width: 100%; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center")}>
         <div style={css("flex: 1 1 380px; min-width: 0")}>
           <h2 style={css(H2)}>Our team</h2>
           <p style={css("margin: 10px 0 0; font-size: 16px; line-height: 1.65; color: #454545; max-width: 480px")}>We’ve been where you are: scanning menus, translating ingredients and wondering if it’s safe to eat. That’s exactly why we built Mashi.</p>

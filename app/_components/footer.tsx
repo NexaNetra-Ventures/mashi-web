@@ -10,7 +10,7 @@ export function Footer({ variant = "site" }: { variant?: "home" | "site" }) {
   const links = variant === "home" ? HOME_LINKS : SITE_LINKS;
   return (
     <footer style={css("background: #24457A; color: #FFE9DC")}>
-      <div style={css("max-width: 1240px; margin: 0 auto; padding: 56px 32px 32px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between")}>
+      <div style={css("max-width: 100%; margin: 0 auto; padding: 56px 32px 32px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between")}>
         <div style={css("flex: 1 1 360px; min-width: 0")}>
           <Logo uid="f" wordColor="#FFF6EC" />
           <p style={css("margin: 8px 0 0; font-size: 15px; line-height: 1.6; max-width: 380px")}>Trusted food discovery in Seoul, for every dietary need.</p>
@@ -34,7 +34,7 @@ export function Footer({ variant = "site" }: { variant?: "home" | "site" }) {
           </div>
         </div>
       </div>
-      <p style={css("max-width: 1240px; margin: 0 auto; padding: 20px 32px 32px; box-sizing: border-box; font-size: 13px; color: #F2B99C; border-top: 1px solid rgba(225,255,232,0.15)")}>© 2026 Mashi. All rights reserved.</p>
+      <p style={css("max-width: 100%; margin: 0 auto; padding: 20px 32px 32px; box-sizing: border-box; font-size: 13px; color: #F2B99C; border-top: 1px solid rgba(225,255,232,0.15)")}>© 2026 Mashi. All rights reserved.</p>
     </footer>
   );
 }
