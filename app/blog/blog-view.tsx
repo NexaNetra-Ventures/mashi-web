@@ -116,7 +116,7 @@ export function BlogView() {
           <div style={css("max-width: 100%; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between")}>
             <div style={css("flex: 1 1 380px; min-width: 0")}>
               <h2 id="news-title" style={css(`margin: 0; ${HAHMLET} font-size: 30px; color: #24457A`)}>New guides in your inbox</h2>
-              <p style={css("margin: 6px 0 0; font-size: 15px; color: #454545")}>One email when a new guide is out. No spam.</p>
+              <p style={css("margin: 6px 0 0; font-size: 15px; color: #454545")}>One email when a new guide is out.</p>
             </div>
             <div style={css("flex: 1 1 420px; min-width: 0")}>
               <EmailForm

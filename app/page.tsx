@@ -7,7 +7,7 @@ import { EmailForm } from "./_components/email-form";
 import { Faq } from "./_components/faq";
 import { Footer } from "./_components/footer";
 import { Header } from "./_components/header";
-import { HomeFinder } from "./_components/home-finder";
+import { PhoneMockup } from "./_components/phone-mockup";
 import { Photo } from "./_components/photo";
 
 const SHADOW = "0 14px 34px rgba(36,69,122,0.12)";
@@ -32,18 +32,20 @@ const picks = SPOTS.slice(0, 6).map((s) => ({ ...s, area: areaById(s.area) }));
 export default function Home() {
   return (
     <div className="mashi mashi-text">
-      <div style={css("position: relative; overflow: hidden; background: linear-gradient(180deg, #FFF6EC 0%, #FFE9DC 100%)")}>
+      <div style={css("background: #FFF6EC")}>
         <Header active="home" dropdown uid="home" />
 
-        <section id="map" style={css("position: relative; max-width: 100%; margin: 0 auto; padding: 40px 32px 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center")}>
-          <div style={css("flex: 1 1 460px; min-width: 0")}>
+        <div style={css("position: relative; overflow: hidden; background: #92B3BC url(/images/seoul-hero.webp) center bottom / cover no-repeat")}>
+          <div aria-hidden="true" style={css("position: absolute; inset: 0; background: linear-gradient(90deg, rgba(36,69,122,0.78) 0%, rgba(36,69,122,0.55) 42%, rgba(36,69,122,0.06) 72%)")} />
+        <section id="map" style={css("position: relative; z-index: 1; max-width: 1640px; margin: 0 auto; padding: 120px 48px 48px; min-height: 660px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start")}>
+          <div style={css("flex: 1.45 1 0; min-width: 440px")}>
             <span style={css("display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.85); border: 1px solid #FFFFFF; border-radius: 999px; padding: 6px 14px 6px 6px; font-size: 13.5px; color: #24457A; box-shadow: 0 6px 16px rgba(36,69,122,0.10)")}>
               <span aria-hidden="true" style={css("background: #E65A28; color: #FFFFFF; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700")}>New</span>
-              Food finder for Seoul, launching soon
+              Food finder for Seoul, app launching soon
             </span>
-            <h1 style={css(`margin: 18px 0 0; ${HAHMLET} font-size: clamp(42px, 5.2vw, 66px); line-height: 1.08; letter-spacing: -1px; color: #24457A`)}>Travel confidently. Eat food you can trust in Seoul.</h1>
-            <p style={css("margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #454545; max-width: 520px")}>Mashi helps travelers find food that fits their dietary needs, from halal and vegetarian to no pork and allergies, with community insights and expert-verified places.</p>
-            <p style={css("margin: 10px 0 0; font-size: 14px; color: #5C2D1B")}>Mashi comes from 맛있다 (masitda), Korean for “delicious”.</p>
+            <h1 style={css(`margin: 14px -10vw 0 0; ${HAHMLET} font-size: clamp(32px, 3.3vw, 62px); line-height: 1.02; letter-spacing: -1px; color: #FFFFFF; text-shadow: 0 2px 18px rgba(20,40,80,0.35)`)}>Travel confidently.<br />Eat food you can trust in Seoul.</h1>
+            <p style={css("margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #FFFFFF; max-width: 520px")}>Mashi helps travelers find food that fits their dietary needs, from halal and vegetarian to no pork and allergies, with community insights and expert-verified places.</p>
+            <p style={css("margin: 10px 0 0; font-size: 14px; color: rgba(255,255,255,0.85)")}>Mashi comes from 맛있다 (masitda), Korean for “delicious”.</p>
             <div style={css("margin-top: 28px; max-width: 540px")}>
               <EmailForm
                 id="email-hero"
@@ -54,16 +56,13 @@ export default function Home() {
                 thanksStyle="background: #FFFFFF; border-radius: 999px; padding: 18px 26px; color: #24457A; box-shadow: 0 14px 34px rgba(36,69,122,0.12)"
               />
             </div>
-            <p style={css("margin: 12px 0 0 20px; font-size: 13px; color: #555555")}>We’ll email you once when the app launches. No spam.</p>
-            <div style={css("margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px")}>
-              <span style={css("font-size: 13px; color: #555555; margin-right: 2px")}>Every place shows how it was checked</span>
-              {LABELS.map((l) => (
-                <span key={l.label} style={css(`font-size: 12.5px; color: ${l.fg}; background: ${l.bg}; border-radius: 999px; padding: 4px 12px`)}>{l.label}</span>
-              ))}
-            </div>
+            <p style={css("margin: 12px 0 0 20px; font-size: 13px; color: rgba(255,255,255,0.85)")}>We’ll email you once when the app launches.</p>
           </div>
-          <HomeFinder />
+          <div style={css("flex: 1 1 0; min-width: 340px; display: flex; justify-content: center")}>
+            <PhoneMockup />
+          </div>
         </section>
+        </div>
       </div>
 
       <section id="areas" aria-label="Explore by area" style={css("max-width: 100%; margin: 0 auto; padding: 40px 32px 24px")}>
